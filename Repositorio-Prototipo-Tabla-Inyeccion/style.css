@@ -1,0 +1,71 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+.PantallaTablas {
+    background-color: rgb(197, 197, 197);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    height: 100%;
+    gap: 50px;
+    padding: 60px;
+}
+
+.tabla_Revision {
+    display: flex;
+    justify-content: center;
+    border-width: 3px;
+    border-style: solid;
+    border-color: black;
+    border-image: initial;
+}
+
+.tabla_Control {
+    width: 600px;
+    height: 300px;
+    display: flex;
+    justify-content: right;
+    background-color: rgb(171, 172, 173);
+    flex-direction: row;
+    border-width: 4px;
+    border-style: solid;
+    border-color: black;
+    border-image: initial;
+    padding: 20px;
+
+    .tabla_MoldesUso {
+        width: 50%;
+        height: 50%;
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        border-width: 2px;
+        border-style: solid;
+        border-color: rgb(106, 101, 101);
+    }
+}
+
+.contenedor{     /*square beigeSquare*/
+    background-color: beige;
+    width: 200px;
+    height: 100px;
+    padding: 10px;
+    text-align: center;
+}
+
+.FichaMolde1{
+    width: 82px;
+    height: 82px;
+    /* padding: 10px; */
+    display: flex;
+    cursor: grab;
+    text-align: center;
+    margin-bottom: 20px;
+    border: 2px solid black;
+    background-color: white;
+    font-size: 100%;
+}
